@@ -1,0 +1,6 @@
+{
+  "name": "DevInsights — Multi-VCS Developer Analytics",
+  "description": "Unified client-side developer analytics dashboard normalizing commits, pull/merge requests, issues, language affinity, and velocity metrics across GitHub, GitLab, and Bitbucket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
